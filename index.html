@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dear Savita Mam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div id="stage1" class="stage active">
+      <div class="gift-box" onclick="showInput()">
+         👉🎂👈
+      </div>
+      <p class="below-text">We Have a Surprise For Youu Dear Savita Mam </p>
+    </div>
+
+    <div id="stage2" class="stage">
+      <input type="text" id="nameInput" placeholder="Enter Your Sweat Name Please...">
+      <button onclick="sayHi()">Continue</button>
+    </div>
+
+    <div id="stage3" class="stage">
+      <h2 id="hiName"></h2>
+      <p>We have something for youu...</p>
+      <button onclick="startGame()">Click to continue</button>
+    </div>
+
+    <div id="stage4" class="stage">
+      <p>Click the hearts one by one ❤️</p>
+      <div class="hearts">
+        <span onclick="nextHeart(1)">💗</span>
+        <span onclick="nextHeart(2)">💗</span>
+        <span onclick="nextHeart(3)">💗</span>
+      </div>
+    </div>
+
+    <div id="stage5" class="stage">
+      <p>Wait...</p>
+    </div>
+
+    <div id="stage6" class="stage">
+      <p>Here We Go.....</p>
+    </div>
+
+    <div id="stage7" class="stage">
+      <h2>Happy Birthday Savita Mam 🎂🎉</h2>
+      <p>Dear Mam, those three years with you are not just memories but treasures of love, care, and learning that we will cherish forever. You have been more than a teacher you are a mentor, a guide, and a source of endless encouragement. Thank you for filling our journey with warmth and positivity. On your birthday, we wish you all the happiness in the world and a future as beautiful as your heart.
+✨ “Happy Birthday, Mam may your life be filled with the same joy and love that you so generously give to us.” ✨🎁🎉💕</p>
+      <button onclick="askGift()">Continue</button>
+    </div>
+
+    <div id="stage8" class="stage">
+      <p id="giftText">Do you want a gift ?</p>
+      <button onclick="giftResponse('yes')">Please..</button>
+      <button onclick="giftResponse('no')">Not Really </button>
+    </div>
+
+    <div id="stage9" class="stage">
+      <p><img src="Group Photo.jpeg" alt="Group Photo" sizes="auto"></p>
+    </div>
+  </div>
+  
+
+  <!-- Background Music -->
+  <audio id="bgMusic" src="Happy Birthday (Piano Version).mp3" loop></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
